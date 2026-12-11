@@ -1,3 +1,6 @@
+// Problem: 3386. Button with Longest Push Time - https://leetcode.com/problems/button-with-longest-push-time/
+
+
 #include <iostream>
 #include <vector>
 #include <algorithm>
@@ -20,3 +23,6 @@ public:
         return idx;
     }
 };
+
+// Time Complexity: O(n), where n is the number of events in the input vector. We iterate through the events once to find the button with the longest push time.
+// Space Complexity: O(1), as we are using a constant amount of extra space for variables t and idx, regardless of the input size.
